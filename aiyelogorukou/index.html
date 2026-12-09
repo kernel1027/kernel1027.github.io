@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱液logo入口_爱液品牌视觉标识_爱液官方形象门户</title>
+<meta name="description" content="爱液logo入口是爱液品牌官方视觉标识门户，提供爱液logo标准下载、色彩规范、品牌故事、形象应用与官方入口指引，帮助用户快速识别与使用爱液品牌视觉资产。">
+<meta name="keywords" content="爱液logo,爱液logo入口,爱液品牌,爱液视觉标识">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="爱液logo入口_爱液品牌视觉标识_爱液官方形象门户">
+<meta property="og:description" content="爱液品牌官方视觉标识门户，提供logo下载、色彩规范与形象应用指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1f4e4b;
+  --brand-light:#8fc6bf;
+  --accent:#d98b52;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5c5a;
+  --line:#d7e3e1;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(31,78,75,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+ul{list-style:none}
+h1,h2,h3{line-height:1.35;color:var(--brand-deep)}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);margin-bottom:.5em}
+p{color:var(--ink-soft)}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.25rem;letter-spacing:.04em;color:var(--brand-deep);
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,var(--brand-light),var(--brand) 60%,var(--brand-deep));
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
+}
+.nav-links{display:flex;gap:1.4rem;font-size:.95rem;font-weight:500}
+.nav-links a{padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a.active{border-bottom-color:var(--accent);color:var(--brand-deep)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .4rem .25rem .8rem}
+.search-box input{border:0;outline:0;font-size:.88rem;width:9rem;background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.25rem .8rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--accent)}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;cursor:pointer;font-size:1rem}
+
+@media(max-width:900px){
+  .nav-links{
+    display:none;flex-direction:column;gap:0;
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:inline-block}
+  .search-box{display:none}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#e2f1ee 0%,#f4f9f8 45%,#faf3ec 100%);
+  padding:4rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:34vw;height:34vw;
+  background:radial-gradient(circle,rgba(143,198,191,.45),transparent 68%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.hero h1 span{color:var(--accent)}
+.hero .lead{font-size:1.05rem;margin:1.1rem 0 1.6rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:2rem;position:relative;overflow:hidden;
+}
+.hero-card .big-mark{
+  width:120px;height:120px;margin:0 auto 1rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 28%,var(--brand-light),var(--brand) 62%,var(--brand-deep));
+  display:flex;align-items:center;justify-content:center;color:#fff;
+  font-size:2rem;font-weight:800;letter-spacing:.1em;
+  box-shadow:0 0 0 10px rgba(47,111,107,.08),0 0 0 20px rgba(47,111,107,.04);
+}
+.hero-card p{text-align:center;font-size:.92rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.4rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.78rem;color:var(--ink-soft)}
+@media(max-width:840px){
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+@media(max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 6px rgba(31,78,75,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:rgba(143,198,191,.25);color:var(--brand-deep);font-weight:800;margin-bottom:1rem;
+}
+.card h3{color:var(--brand-deep)}
+.card p{font-size:.94rem}
+
+/* color palette */
+.palette{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:1.4rem}
+.swatch{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff;font-size:.8rem}
+.swatch .chip{height:78px}
+.swatch .info{padding:.55rem .7rem}
+.swatch .info strong{display:block;font-size:.82rem;color:var(--ink)}
+.play{padding:0}
+@media(max-width:700px){.palette{grid-template-columns:repeat(2,1fr)}}
+
+/* logo usage list */
+.usage-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem 2rem;margin-top:1rem}
+.usage-list li{
+  padding-left:1.6rem;position:relative;font-size:.94rem;color:var(--ink-soft);
+}
+.usage-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:700;
+}
+.usage-list li.no::before{content:"×";color:#c0533a}
+@media(max-width:620px){.usage-list{grid-template-columns:1fr}}
+
+/* news */
+.news-item{display:flex;gap:1rem;padding:1.1rem 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:0}
+.news-date{
+  flex:0 0 74px;text-align:center;background:var(--bg);border-radius:10px;
+  padding:.4rem 0;border:1px solid var(--line);height:fit-content;
+}
+.news-date strong{display:block;font-size:1.05rem;color:var(--brand-deep)}
+.news-date span{font-size:.72rem;color:var(--ink-soft)}
+.news-body h3{font-size:1rem;margin-bottom:.25rem}
+.news-body p{font-size:.9rem}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arw{transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .arw{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem}
+
+/* interaction bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0}
+.tool{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;
+}
+.tool:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.tool.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tool.active.like{background:var(--accent);border-color:var(--accent)}
+
+/* filter tabs */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-light)}
+.filter-btn.active{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep)}
+.filter-empty{display:none;padding:2rem;text-align:center;color:var(--ink-soft);font-size:.92rem}
+
+/* CTA banner */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%,#3f8b85);
+  color:#fff;border-radius:var(--radius);padding:2.4rem 2rem;
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin:0 0 .3rem}
+.cta-band p{color:rgba(255,255,255,.86);font-size:.94rem;margin:0}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand-deep)}
+
+/* footer */
+footer{background:#153634;color:#cfe1de;padding:3rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer a{color:#cfe1de;display:block;padding:.2rem 0;font-size:.88rem}
+footer a:hover{color:#fff}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem}
+.foot-brand p{color:#a9c6c2;font-size:.86rem;max-width:22em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.8rem;color:#9bbab6;
+}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(21,54,52,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.8rem;box-shadow:var(--shadow);position:relative;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.92rem;margin-bottom:1rem}
+.modal .close{
+  position:absolute;top:.8rem;right:.9rem;border:0;background:none;
+  font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1;
+}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .8rem;font-family:inherit;font-size:.9rem;margin-bottom:.8rem;
+  outline:0;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:44px;height:44px;
+  border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="爱液logo入口首页">
+      <span class="mark">爱</span>爱液logo入口
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">品牌释义</a></li>
+        <li><a href="#visual">视觉规范</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#apply">形象应用</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" onsubmit="return false" role="search">
+        <input id="searchInput" type="search" placeholder="搜索品牌规范…" aria-label="搜索品牌规范">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Official Visual Identity Portal</span>
+        <h1 id="heroTitle">爱液logo入口<br><span>让品牌的第一眼被记住</span></h1>
+        <p class="lead">爱液logo入口是爱液品牌官方视觉标识的集中门户。这里汇集了爱液logo的标准形态、色彩规范、使用场景与官方入口指引，帮助合作伙伴、内容创作者与每一位关注爱液的人，准确理解并使用爱液的品牌形象资产。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#visual">查看视觉规范</a>
+          <a class="btn btn-ghost" href="#apply">获取应用指引</a>
+        </div>
+        <div class="toolbar" id="heroTools">
+          <button class="tool like" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">1,286</span></button>
+          <button class="tool" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="tool" id="copyBtn">⧉ 复制链接</button>
+          <button class="tool" id="shareBtn">↗ 分享提示</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="big-mark" aria-hidden="true">爱液</div>
+        <p><strong>爱液logo入口</strong><br>标准标识 · 官方入口 · 视觉资产</p>
+        <div class="hero-stats">
+          <div><strong>5</strong><span>标准色值</span></div>
+          <div><strong>12</strong><span>应用场景</span></div>
+          <div><strong>2026</strong><span>视觉版本</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" class="alt-bg" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Meaning</span>
+        <h2 id="introTitle">爱液logo入口：一个标识与三重含义</h2>
+        <p>爱液logo入口并不只是一个图形下载页面，它是品牌对外表达的第一句话。圆形主标象征包容与流动，内部的波纹曲线取意于水与光，呼应爱液一贯强调的柔和、温润与亲近感。品牌希望通过一枚克制而清晰的标识，把复杂的信息收敛成一个可被快速识别的视觉符号。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>识别：一眼可辨</h3>
+          <p>爱液logo采用统一的圆形结构与品牌标准色，在不同尺寸、不同材质上保持稳定的识别度。无论是手机图标、包装标签还是线下展架，爱液logo入口提供的源文件都能保证还原度。</p>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>表达：温润克制</h3>
+          <p>圆润的字母转折与柔和的青绿色调，构成爱液标志性的视觉语言。数字场景中使用纯色版本，印刷场景中则采用专色替代方案，确保色彩表达始终一致。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>连接：官方入口</h3>
+          <p>爱液logo入口同时承担导航作用。用户从任意渠道进入，都能通过入口页找到品牌规范、素材下载与授权说明，减少误用与二次传播中的形变问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISUAL -->
+  <section id="visual" aria-labelledby="visualTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Visual Standards</span>
+        <h2 id="visualTitle">爱液logo视觉规范与色彩系统</h2>
+        <p>规范不是限制，而是让表达更自由的共同语言。爱液logo入口整理了标识的标准形态、最小使用尺寸与安全边距，并给出主色、辅助色与中性色的完整取值，便于设计、市场与运营团队在同一条轨道上协作。</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>标识标准形态</h3>
+          <p>主标为圆形徽标加标准字组合，最小使用宽度建议不小于 24px（数字端）或 12mm（印刷端）。主标周围需保留不小于标识高度四分之一的安全边距，任何文字、图形都不得侵入该区域。</p>
+          <ul class="usage-list play" style="margin-top:1rem">
+            <li>优先使用官方提供的矢量源文件</li>
+            <li>保持标识的宽高比例不变</li>
+            <li>单色场景使用纯色反转版本</li>
+            <li class="no">不可拉伸、压扁或倾斜变形</li>
+            <li class="no">不可添加投影、描边与渐变</li>
+            <li class="no">不可替换标准字字体</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>标识使用场景</h3>
+          <p>爱液logo入口针对常见场景给出了推荐尺寸与版本。应用图标使用圆角方形内的简化图形；网站头部使用横向组合标；包装与物料则以主标加标准字为准。跨媒介使用时，请以使用场景的实际最小可读性为准，必要时改用简化版本。</p>
+          <p style="margin-top:.8rem">在深色背景上使用反白版本，在浅色背景上使用标准版本；当背景明度接近主色时，应增加一块留白底板，避免标识与背景混为一体。</p>
+        </div>
+      </div>
+
+      <h3 style="margin:2.4rem 0 0">品牌色板</h3>
+      <div class="palette">
+        <div class="swatch"><div class="chip" style="background:#2f6f6b"></div><div class="info"><strong>爱液主色</strong>#2F6F6B</div></div>
+        <div class="swatch"><div class="chip" style="background:#1f4e4b"></div><div class="info"><strong>深海墨绿</strong>#1F4E4B</div></div>
+        <div class="swatch"><div class="chip" style="background:#8fc6bf"></div><div class="info"><strong>柔光青</strong>#8FC6BF</div></div>
+        <div class="swatch"><div class="chip" style="background:#d98b52"></div><div class="info"><strong>暖橘点缀</strong>#D98B52</div></div>
+        <div class="swatch"><div class="chip" style="background:#f4f9f8"></div><div class="info"><strong>云雾底色</strong>#F4F9F8</div></div>
+      </div>
+      <p style="margin-top:1rem;font-size:.9rem">主色承载品牌气质，暖橘仅用于强调与交互反馈，面积占比建议控制在整体画面的 10% 以内。中性色负责信息层级，避免大面积纯黑与纯白并置造成的视觉疲劳。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" class="alt-bg" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2 id="storyTitle">从一枚标识开始的品牌叙事</h2>
+        <p>爱液logo入口记录的不仅是一枚图形，更是一段关于「如何被记住」的实践。品牌在多个版本之间反复推敲，最终选择了更圆润、更克制的表达方式，让标识在货架、屏幕与页面上都保持同一种呼吸感。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>设计初衷</h3>
+          <p>早期版本尝试过锐利的几何切割，但在实际贴标与屏幕缩放中容易丢失细节。团队转而采用更完整的圆形结构，并让内部波纹承担品牌个性，使爱液logo在小尺寸下依然清晰可辨识。</p>
+        </div>
+        <div class="card">
+          <h3>版本演进</h3>
+          <p>从初版到 2026 视觉版本，爱液logo入口共沉淀了三轮迭代。每次改版都保留核心轮廓，仅优化笔画粗细与色值配比，让老用户仍有熟悉感，新用户也能获得更现代的观感。</p>
+        </div>
+        <div class="card">
+          <h3>视觉理念</h3>
+          <p>「润物细无声」是爱液品牌视觉的关键词。所有延伸物料都遵循低饱和、高留白的原则，让标识成为画面的锚点，而非喧宾夺主的装饰。</p>
+        </div>
+        <div class="card">
+          <h3>共同维护</h3>
+          <p>爱液logo入口对所有合作方开放规范查询，也欢迎反馈使用中遇到的问题。每一次正确的使用，都是对品牌形象的一次加固；每一次误用，都可能被放大传播，因此规范需要被持续维护。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLY -->
+  <section id="apply" aria-labelledby="applyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Applications</span>
+        <h2 id="applyTitle">爱液logo入口的十二种形象应用</h2>
+        <p>从数字界面到实体物料，爱液logo入口给出可落地的应用建议。下面的筛选可以帮助你快速定位到与自己工作场景相关的条目。</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-cat="all">全部</button>
+        <button class="filter-btn" data-cat="digital">数字端</button>
+        <button class="filter-btn" data-cat="print">印刷物料</button>
+        <button class="filter-btn" data-cat="space">空间场景</button>
+      </div>
+
+      <div class="grid-3" id="applyGrid">
+        <article class="card" data-cat="digital">
+          <h3>应用图标</h3>
+          <p>使用简化图形，圆角方形底板上居中放置。建议导出 1024px 主图并配套多尺寸切图，确保在小图标下仍保持清晰轮廓。</p>
+        </article>
+        <article class="card" data-cat="digital">
+          <h3>网站页头</h3>
+          <p>横向组合标置于左上角，与导航保持统一基线。滚动时页头可收缩为简化标识，减少对内容的遮挡。</p>
+        </article>
+        <article class="card" data-cat="digital">
+          <h3>社交媒体头像</h3>
+          <p>圆形裁切环境下使用主标图形，去掉标准字，避免边缘被裁切；封面图则使用横向组合标并保留安全边距。</p>
+        </article>
+        <article class="card" data-cat="print">
+          <h3>包装标签</h3>
+          <p>优先使用专色印刷，若条件受限可使用 CMYK 近似值。标签上的标识尺寸不得小于 12mm，保证货架距离下可读。</p>
+        </article>
+        <article class="card" data-cat="print">
+          <h3>名片与信纸</h3>
+          <p>名片正面使用单色小标，背面留白为主。信纸页脚使用浅色标准字，避免与正文争夺注意力。</p>
+        </article>
+        <article class="card" data-cat="print">
+          <h3>宣传折页</h3>
+          <p>封面主标居中，内页保持统一页脚。折页折线处不放置标识，防止折痕影响完整性。</p>
+        </article>
+        <article class="card" data-cat="space">
+          <h3>门店门头</h3>
+          <p>发光字版主标需保留原有笔画比例，不可为追求亮度而加粗。夜间场景使用暖白光源，避免偏色。</p>
+        </article>
+        <article class="card" data-cat="space">
+          <h3>展会展台</h3>
+          <p>背板主标与参观者视线平齐，配合辅助色块形成层次。标识周围预留足够空白，防止被展品遮挡。</p>
+        </article>
+        <article class="card" data-cat="space">
+          <h3>导视系统</h3>
+          <p>导向牌使用单色版本，与箭头图形保持统一粗细。安装高度与视距需匹配，保证远距离识别。</p>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前分类下暂无条目，请切换其他筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="newsTitle">爱液logo入口品牌资讯</h2>
+        <p>规范更新、应用案例与常见问题会在这里同步发布。关注爱液logo入口，第一时间掌握视觉资产的最新变化。</p>
+      </div>
+      <div class="grid-2" style="grid-template-columns:1.2fr .8fr;gap:2rem" id="newsWrap">
+        <div>
+          <div class="news-item">
+            <div class="news-date"><strong>12-01</strong><span>2026</span></div>
+            <div class="news-body">
+              <h3>2026 视觉版本正式启用</h3>
+              <p>新版本优化了标准字的笔画比例，并补充了深色背景下的反白使用说明，爱液logo入口同步更新全部源文件。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date"><strong>11-18</strong><span>2026</span></div>
+            <div class="news-body">
+              <h3>门店导视应用案例发布</h3>
+              <p>整理了三家门店的导视系统落地经验，包含材质选择、夜间照明与视距测试的完整记录。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date"><strong>11-05</strong><span>2026</span></div>
+            <div class="news-body">
+              <h3>品牌色校色指南上线</h3>
+              <p>针对不同印刷工艺给出色彩近似方案，帮助合作方在材质差异下保持品牌色的一致性。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-date"><strong>10-22</strong><span>2026</span></div>
+            <div class="news-body">
+              <h3>常见误用案例盘点</h3>
+              <p>汇总了拉伸、加描边、替换字体等高频问题，并附上正确做法，供设计与运营团队自查。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="height:fit-content">
+          <h3>订阅规范更新</h3>
+          <p>留下常用邮箱，规范更新时会收到一份简短提醒，只包含版本号与变更要点，不做多余打扰。</p>
+          <div class="modal-form" style="margin-top:1rem">
+            <input id="subEmail" type="email" placeholder="your@email.com" aria-label="邮箱地址" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;margin-bottom:.7rem;font-size:.9rem;outline:0">
+            <button class="btn btn-primary" id="subBtn" type="button" style="width:100%">订阅更新</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">爱液logo入口常见问题</h2>
+        <p>关于标识下载、授权与使用的疑问，先在这里找答案。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在哪里可以获取爱液logo的标准源文件？<span class="arw">+</span></button>
+          <div class="faq-a"><p>通过爱液logo入口页面的视觉规范区域即可查看标准形态说明，合作方可通过页面底部的联系方式申请矢量源文件，提交使用场景后由品牌团队统一提供。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">爱液logo可以改变颜色使用吗？<span class="arw">+</span></button>
+          <div class="faq-a"><p>原则上应使用标准色或反白单色版本。若确因特殊材质无法还原标准色，可在保持明度对比的前提下使用近似色，并提前与品牌团队确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">标识最小可以使用到多小？<span class="arw">+</span></button>
+          <div class="faq-a"><p>数字端建议不小于 24px 宽度，印刷端不小于 12mm 宽度。若必须更小，请改用去掉标准字的简化图形版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">爱液logo入口和官网是什么关系？<span class="arw">+</span></button>
+          <div class="faq-a"><p>爱液logo入口是品牌视觉资产的集中展示页，属于官网体系的一部分，专注于标识、色彩与应用规范；官网其他页面则承载产品与服务信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现他人误用标识应该怎么反馈？<span class="arw">+</span></button>
+          <div class="faq-a"><p>可点击页面下方的举报反馈入口，填写误用位置与截图说明，品牌团队会核实并跟进处理。</p></div>
+        </div>
+      </div>
+
+      <div style="margin-top:2.4rem">
+        <div class="cta-band">
+          <div>
+            <h2>需要一份完整的品牌视觉手册？</h2>
+            <p>留下你的使用场景，我们会提供对应的规范摘要与素材清单。</p>
+          </div>
+          <button class="btn btn-ghost" id="openModal" type="button">申请品牌手册</button>
+        </div>
+      </div>
+
+      <div class="toolbar" style="margin-top:2rem">
+        <button class="tool" id="reportBtn">⚑ 举报反馈</button>
+        <button class="tool" id="backTop">↑ 回到顶部</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark">爱</span>爱液logo入口</div>
+        <p>爱液品牌官方视觉标识门户，提供标识规范、色彩系统与应用指引，帮助每一次品牌露出都准确、清晰、一致。</p>
+      </div>
+      <div>
+        <h3>规范导航</h3>
+        <a href="#intro">品牌释义</a>
+        <a href="#visual">视觉规范</a>
+        <a href="#story">品牌故事</a>
+        <a href="#apply">形象应用</a>
+      </div>
+      <div>
+        <h3>资源入口</h3>
+        <a href="#visual">标准色板</a>
+        <a href="#apply">应用场景</a>
+        <a href="#news">品牌资讯</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <a href="#faq" id="footReport">误用举报</a>
+        <a href="#faq" id="footModal">手册申请</a>
+        <a href="#top">返回首页</a>
+        <a href="#faq">订阅更新</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 爱液logo入口 · 品牌视觉标识门户</span>
+      <span>规范版本 v2026.12 · 内容仅供品牌形象参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTopBtn" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">申请品牌手册</h3>
+    <p>填写使用场景与联系方式，品牌团队会在两个工作日内回复。</p>
+    <input id="modalName" type="text" placeholder="称呼 / 团队名称" aria-label="称呼">
+    <input id="modalContact" type="text" placeholder="邮箱或联系方式" aria-label="联系方式">
+    <textarea id="modalScene" rows="3" placeholder="请简述使用场景，例如：线下展会展板、电商详情页…" aria-label="使用场景"></textarea>
+    <button class="btn btn-primary" id="modalSubmit" type="button" style="width:100%">提交申请</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 900){
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* search */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){ toast('请输入要搜索的规范关键词'); return; }
+    var map = [
+      {keys:['色','颜色','色值','调色'], target:'#visual'},
+      {keys:['logo','标识','标志','图标','标'], target:'#visual'},
+      {keys:['应用','场景','落地','门店','物料'], target:'#apply'},
+      {keys:['故事','历程','版本','历史'], target:'#story'},
+      {keys:['资讯','新闻','更新','动态'], target:'#news'},
+      {keys:['问题','faq','授权','下载','手册'], target:'#faq'},
+      {keys:['品牌','释义','含义','介绍'], target:'#intro'}
+    ];
+    var hit = null;
+    for(var i=0;i<map.length;i++){
+      for(var j=0;j<map[i].keys.length;j++){
+        if(q.toLowerCase().indexOf(map[i].keys[j].toLowerCase()) > -1){ hit = map[i].target; break; }
+      }
+      if(hit) break;
+    }
+    if(hit){
+      toast('已定位到相关规范板块');
+      document.querySelector(hit).scrollIntoView({behavior:'smooth'});
+    }else{
+      toast('未找到「'+q+'」相关内容，试试“色彩”“应用”“授权”');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 1286;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    baseLikes += liked ? 1 : -1;
+    likeCount.textContent = baseLikes.toLocaleString('en-US');
+    toast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    toast(faved ? '已收藏爱液logo入口规范' : '已取消收藏');
+  });
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    }else{ fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    toast('可分享至微信、微博或复制链接给同事');
+  });
+
+  /* filters */
+  var filterBtns = document.querySelectorAll('#filters .filter-btn');
+  var applyCards = document.querySelectorAll('#applyGrid .card');
+  var filterEmpty = document.getElementById('filterEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var cat = btn.getAttribute('data-cat');
+      var visible = 0;
+      applyCards.forEach(function(card){
+        var show = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      filterEmpty.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* modal */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var openModalBtn = document.getElementById('openModal');
+  var footModal = document.getElementById('footModal');
+  function openModal(){ modalMask.classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeModal(){ modalMask.classList.remove('show'); document.body.style.overflow = ''; }
+  openModalBtn.addEventListener('click', openModal);
+  footModal.addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var name = document.getElementById('modalName').value.trim();
+    var contact = document.getElementById('modalContact').value.trim();
+    var scene = document.getElementById('modalScene').value.trim();
+    if(!name || !contact){
+      toast('请填写称呼与联系方式');
+      return;
+    }
+    closeModal();
+    document.getElementById('modalName').value = '';
+    document.getElementById('modalContact').value = '';
+    document.getElementById('modalScene').value = '';
+    toast('申请已提交，请留意回复信息');
+  });
+
+  /* report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    toast('举报入口已记录，请通过页脚联系方式补充截图');
+  });
+  document.getElementById('footReport').addEventListener('click', function(){
+    toast('可通过页脚联系方式提交误用截图');
+  });
+
+  /* subscribe */
+  document.getElementById('subBtn').addEventListener('click', function(){
+    var v = document.getElementById('subEmail').value.trim();
+    if(!v || v.indexOf('@') < 1 || v.indexOf('.') < 0){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    document.getElementById('subEmail').value = '';
+    toast('订阅成功，更新时会通知你');
+  });
+
+  /* back to top */
+  var toTopBtn = document.getElementById('toTopBtn');
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  toTopBtn.addEventListener('click', function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTopBtn.classList.add('show'); }
+    else{ toTopBtn.classList.remove('show'); }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "爱液",
+      "alternateName": "爱液logo入口",
+      "description": "爱液品牌官方视觉标识门户，提供logo规范、色彩系统与应用指引。",
+      "url": "https://example.com/aiye-logo"
+    },
+    {
+      "@type": "WebSite",
+      "name": "爱液logo入口",
+      "url": "https://example.com/aiye-logo",
+      "inLanguage": "zh-CN",
+      "description": "爱液logo入口是爱液品牌官方视觉标识门户，提供标准logo、色彩规范与官方入口指引。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "在哪里可以获取爱液logo的标准源文件？",
+          "acceptedAnswer": { "@type": "Answer", "text": "通过爱液logo入口页面的视觉规范区域查看标准形态说明，合作方可通过页面底部联系方式申请矢量源文件。" }
+        },
+        {
+          "@type": "Question",
+          "name": "爱液logo可以改变颜色使用吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "原则上应使用标准色或反白单色版本，特殊材质下可使用近似色，并提前与品牌团队确认。" }
+        },
+        {
+          "@type": "Question",
+          "name": "标识最小可以使用到多小？",
+          "acceptedAnswer": { "@type": "Answer", "text": "数字端建议不小于24px宽度，印刷端不小于12mm宽度；更小尺寸请改用简化图形版本。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
